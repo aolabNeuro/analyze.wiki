@@ -62,10 +62,25 @@ You can also use the Python Docstring Generator extension to automatically gener
 
 
 ## Adding images
-In the .rst file of your choice include the line
+In your docstring or in the .rst file of your choice include the line
 ```
 .. image:: _images/your-image.png
 ```
 
 Then put your image into /docs/source/_images/
 
+## Adding equations
+You can include any LaTeX equations in the documentation.
+
+In your docstring include:
+```
+.. math:: \\frac{ \\sum_{t=0}^{N}f(t,k) }{N}
+```
+Notice the double backslash `\\` to delimit the escape character in python.
+
+To add math to an .rst file of your choice:
+```
+.. math:: 
+
+    \frac{ \sum_{t=0}^{N}f(t,k) }{N}
+```
