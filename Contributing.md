@@ -1,0 +1,1 @@
+To run all the tests, use `python -m unittest discover -s tests`
