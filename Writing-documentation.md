@@ -36,9 +36,9 @@ locate_trials_with_event(trial_events, event_codes, event_columnidx=None):
         event_column (int): Column index to look for events in. Indexing starts at 0. Keep as 'None' if all columns should be analyzed.
         
     Returns:
-        (tuple):
-            (list of arrays): List where each index includes an array of trials containing the event_code corresponding to that index. 
-            (1D Array): Concatenated indices for which trials correspond to which event code.
+        tuple: Tuple containing:
+            | **list of arrays:** List where each index includes an array of trials containing the event_code corresponding to that index. 
+            | **1D Array:** Concatenated indices for which trials correspond to which event code.
                         Can be used as indices to order 'trial_events' by the 'event_codes' input.
     Example::
         >>> aligned_events_str = np.array([['Go', 'Target 1', 'Target 1'],
