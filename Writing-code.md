@@ -31,3 +31,7 @@ Comments should be included whenever any of the following conditions are met:
 * Major analysis section
 * Plotting 
 * Saving
+
+## Using new libraries 
+
+If you are using any new library that requires installation, then the new libraries need to be added to the **'install_requires' variable in setup.py** and the **'autodoc_mock_imports' variable in docs/source/conf.py**
